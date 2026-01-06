@@ -1,19 +1,29 @@
-Mirrored from <https://hackmd.io/@mose/JuliaAstro-meetings>
+Mirrored from: <https://hackmd.io/@mose/JuliaAstro-meetings>
 
 Join: **[Meeting link](https://meet.jit.si/community/JuliaAstro-group)**
 
-## 2025-10-22 16:00 UTC
+# Ideas for the future
 
-### Participants
+## Topics
+
+Add your suggestions:
+
+## Volunteers for presentations
+
+If you're happy to give an _informal_ 5-10-minute presentation about how you use Julia in astronomy, please add your name below:
+
+# 2025-10-22 16:00 UTC
+
+## Participants
 
 - Paul Barrett (GWU)
 - Ian Weaver (SETI)
 - Dave MacMahon
 - Abhro
 
-### Agenda
+## Agenda
 
-#### Ecosystem - Ian
+### Ecosystem - Ian
 
 * Remaining items on [canonization tracking issue](https://github.com/JuliaAstro/JuliaAstro.github.io/issues/59#issue-3029664129). Don't need to solve all of this now, but might be good to add current status of the items below to our new [roadmap page](https://juliaastro.org/home/community/roadmap/) to help keep things transparent:
 
@@ -51,48 +61,48 @@ Join: **[Meeting link](https://meet.jit.si/community/JuliaAstro-group)**
         * Spectral analysis, e.g., SpectralFitting.jl
         * Radiative transfer, e.g., RTModels.jl, Korg.jl, etc.
 
-#### Community
+### Community
 * [Organization member list](https://docs.google.com/spreadsheets/d/1QM-rLlj-wQ9wYOnLI8OZ6NstCVUD9JhRLhu7uA-NLVQ/edit?usp=sharing): did we leave anyone out? Does anyone still need an invite?
 * Does anyone have a copy of the questions asked for the now closed [astropy user survey](https://aas.org/posts/news/2025/03/first-astropy-user-survey-now-open)?
     * Shared by Abhro. Ian made draft [JuliaAstro version here](https://forms.juliaastro.org/community-survey)
 
-#### Radio Astronomy Group (RAG) - Paul
+### Radio Astronomy Group (RAG) - Paul
 * Members welcome
 
-#### More usage examples for JuliaAstro website.
+### More usage examples for JuliaAstro website.
 * How can we solicit these?
 * How should they be organized?
 * Maybe use [astropy-workshop](https://github.com/astropy/astropy-workshop) for inspo
 * https://github.com/barrettp/AAS245Julia
     * notebooks previews: https://barrettp.github.io/AAS245Julia/
     
-## 2025-09-24 16:00 UTC
+# 2025-09-24 16:00 UTC
 
-### Participants
+## Participants
 
  - Paul Barrett (GWU)
  - Ian Weaver (SETI)
  - Jackson Codd ()
  - David MacMahon (SETI)
 
-### Agenda
+## Agenda
 
-#### [NumFOCUS application](https://hackmd.io/@icweaver/JuliaAstro-NumFOCUS/edit) material updates - Ian
+### [NumFOCUS application](https://hackmd.io/@icweaver/JuliaAstro-NumFOCUS/edit) material updates - Ian
 
 * Could reach out to [ORCA](https://join.slack.com/t/orca-astro/shared_invite/zt-3edav0i2p-SPibLmbxDNYqfUF5GAPDMw) for potential advisory committee members
 * More [usage examples](https://juliaastro.org/home/tutorials/#General)!
 
-#### Logo - Ian
+### Logo - Ian
 
 * Will put a ranked vote directly on Julia discourse
 
-#### Radio Astronomy meetings - Paul
+### Radio Astronomy meetings - Paul
 
 * 12 hrs to calibrate 2 hrs of data with CASA. Think we can do that in ~15 minutes
 * https://gwu-edu.zoom.us/j/96868175665
 * 9 am ET biweekly on Wednesday. Next meeting on 01 Oct. 
 
-#### Virtual Astronomy Software Talk (VAST)
+### Virtual Astronomy Software Talk (VAST)
 
 * Once a month on Wednsdays at 11 am ET. Paul B. and Paul T. giving 20 minute talks at meeting in December
     * Paul B:
@@ -102,9 +112,9 @@ Join: **[Meeting link](https://meet.jit.si/community/JuliaAstro-group)**
     * Paul T: EHT
 * Can add recording to JuliaAstro website
 
-## 2025-08-27 16:00 UTC
+# 2025-08-27 16:00 UTC
 
-### Participants
+## Participants
 
  - Paul Barrett (GWU)
  - Chris Garling (UVA)
@@ -113,7 +123,7 @@ Join: **[Meeting link](https://meet.jit.si/community/JuliaAstro-group)**
  - Denis Cioffi
  - Prakrut Chaubal
 
-### Agenda
+## Agenda
  * Adding catalog matching to SkyCoords.jl ([PR](https://github.com/JuliaAstro/SkyCoords.jl/pull/68)). Requires NearestNeighbors.jl dependency -- discussion on Slack around feature creep, what is in scope for this package. (Chris Garling)
      * Pros: Better discoverability, familiar interface (mirrors astropy)
      * Cons: Adds dep to NearestNeighbors.jl
@@ -134,9 +144,9 @@ Join: **[Meeting link](https://meet.jit.si/community/JuliaAstro-group)**
          * Some of Paul's students prefer astropy's display
          * Currently displays entire object, uses a separate function call to display hdu info instead of displaying it by default
 
-## 2025-07-30 16:00 UTC
+# 2025-07-30 16:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -145,7 +155,7 @@ Add yourself (name, affiliation, any other information you want to share):
  - Chris Garling (UVA)
  - Ian Weaver (SETI)
 
-### Agenda
+## Agenda
 
 * JuliaCon
     * Updated talks on [JuliaAstro website](https://juliaastro.org/home/#Talks-and-Presentations). Please reach out if you see any issues or would like additional talks to be included (Ian)
@@ -165,21 +175,21 @@ Add yourself (name, affiliation, any other information you want to share):
         * Calculate filter zeropoints in Vega, ST, AB systems.
         * Calculate synthetic photometry from user-provided spectra.
 
-## 2025-06-25 16:00 UTC
+# 2025-06-25 16:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
  - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
-## 2025-05-28 16:00 UTC
+# 2025-05-28 16:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -191,11 +201,11 @@ Add yourself (name, affiliation, any other information you want to share):
  - Ian Weaver (SETI)
  - Paul Barrett (GWU)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
-#### New items
+### New items
 
 * [FITS.jl](https://github.com/barrettp/FITS.jl) (Paul)
     * Need a General registry-compliant name to register
@@ -226,7 +236,7 @@ Propose your topic:
         * Update: Probably not now, but good to try and combine functionality where we can at some point
     * Ian reached out to them on 13 May about potentially adding some of their packages to our site. No response just yet.
     
-#### Past items
+### Past items
 
 * Sunsetting [Matrix/Element instance](https://riot.im/app/#/room/#JuliaAstro:openastronomy.org) (Ian)
     * Ian put an announcement in the matrix instance 16 May proposing winding down by the end of this month. Pinged channel admins: Mosè and AstroCadair
@@ -243,9 +253,9 @@ Propose your topic:
     * [Photodynamics.jl](https://github.com/langfzac/Photodynamics.jl): [Paper](https://academic.oup.com/mnras/article/540/1/106/8125473) (Eric)
     * [Comrade.jl](https://github.com/ptiede/Comrade.jl)/[EHTJulia](https://github.com/EHTJulia)
     
-## 2025-04-30 16:00 UTC
+# 2025-04-30 16:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -257,7 +267,7 @@ Add yourself (name, affiliation, any other information you want to share):
  - Paul Barrett (GWU)
  - Paul Tiede (CfA)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
@@ -294,20 +304,20 @@ Propose your topic:
             - [more talks](https://juliaastro.org/home/#Talks-and-Presentations)!
             - [ ] [Celeste case study](https://juliahub.com/industries/case-studies/celeste)
 
-### Notes
+## Notes
 
  - ...
 
-## 2025-02-26 17:00 UTC
+# 2025-02-26 17:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
  - Paul Barrett (GWU)
  - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
@@ -315,40 +325,40 @@ Propose your topic:
  - Funding the JuliaAstro community
  - ADASS 2025 topic suggests (25/03/07)
 
-### Notes
+## Notes
 
  - ...
 
-## 2025-01-23 17:00 UTC
+# 2025-01-23 17:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
  - Paul Barrett (GWU)
  - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
  - Organizing the JuliaAstro community
  - Funding the JuliaAstro community
 
-### Notes
+## Notes
 
  - ...
 
-## 2023-08-24 19:00 UTC
+# 2023-08-24 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
  - Paul Barrett (GWU)
  - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
@@ -356,13 +366,13 @@ Propose your topic:
  - Solicit interest in ADASS 23 BoF
  - Discussion of fundamental astronomy modules, e.g., CASAcore, Astrometry, etc.
 
-### Notes
+## Notes
 
  - ...
 
-## 2023-05-25 19:00 UTC
+# 2023-05-25 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -370,19 +380,19 @@ Add yourself (name, affiliation, any other information you want to share):
  - Dave MacMahon (UCB)
  - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
  - Julia Tutorials for Astronomical Meetings
 
-### Notes
+## Notes
 
  - ...
 
-## 2023-04-28 19:00 UTC
+# 2023-04-28 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -390,58 +400,58 @@ Add yourself (name, affiliation, any other information you want to share):
  - Dave MacMahon (UCB)
  - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
  - Julia Tutorials for Astronomical Meetings
 
-### Notes
+## Notes
 
  - ...
 
-## 2023-03-24 19:00 UTC
+# 2023-03-24 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
  - Paul Barrett (GWU)
  - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
  - Julia Tutorials for Astronomical Meetings
 
-### Notes
+## Notes
 
  - ...
 
 
-## 2023-02-24 19:00 UTC
+# 2023-02-24 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
  - Paul Barrett (GWU)
  - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
  - Julia Tutorials for Astronomical Meetings
 
-### Notes
+## Notes
 
  - ...
 
-## 2023-01-27 19:00 UTC
+# 2023-01-27 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -449,19 +459,19 @@ Add yourself (name, affiliation, any other information you want to share):
 - Dave MacMahon (UCB)
 - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
 - ...
 
-### Notes
+## Notes
 
 - ...
 
-## 2022-12-01 19:00 UTC
+# 2022-12-01 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -469,38 +479,38 @@ Add yourself (name, affiliation, any other information you want to share):
 - Mosè Giordano (UCL)
 - Adam Wheeler (Ohio State)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
 - Action item: William to update and merge unified docs before next meeting
 
-### Notes
+## Notes
 
 - ...
 
-## 2022-10-28 18:00 UTC
+# 2022-10-28 18:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
 - Paul Tiede (Harvard CfA)
 - Mosè Giordano (UCL)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
 - ...
 
-### Notes
+## Notes
 
 - Paul mentioned the need of having a lightweight version of [`AstroImages.jl`](https://github.com/JuliaAstro/AstroImages.jl) which only deals with the array interface, without the plotting stuff.  Maybe [`SkyImages.jl`](https://gitlab.com/aplavin/SkyImages.jl) can satisfy the need?
 
-## 2022-09-23 18:00 UTC
+# 2022-09-23 18:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -508,7 +518,7 @@ Add yourself (name, affiliation, any other information you want to share):
 - Martín Mestre
 - Miles Lucas (UH/IfA)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
@@ -520,13 +530,13 @@ Propose your topic:
     - PhotonTransferCurve.jl (JuliaPhysics -> JuliaHCI)
         - I also want to also work on PhotonCountingHistograms.jl
 
-### Notes
+## Notes
 
 - ...
 
-## 2022-08-26 18:00 UTC
+# 2022-08-26 18:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -534,14 +544,14 @@ Add yourself (name, affiliation, any other information you want to share):
 - Will Thompson (UVic)
 - Mose Giordano (UCL)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
 - WT: docs overhaul proposal
 - ...
 
-### Notes
+## Notes
 
 - Will added new tutorials at https://juliaastro.org/dev/tutorials/
 - Open PR: https://github.com/JuliaAstro/JuliaAstro.github.io/pull/27 ([preview](http://juliaastro.org/previews/PR27/modules/Optimization/))
@@ -550,9 +560,9 @@ Propose your topic:
     - version of the package is not shown, we should at least have a link to the up-to-date docs
 - Paul's working on Novas.jl
 
-## 2022-06-24 18:00 UTC
+# 2022-06-24 18:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -562,7 +572,7 @@ Add yourself (name, affiliation, any other information you want to share):
 - Eric Ford (Penn State)
 
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
@@ -572,7 +582,7 @@ Propose your topic:
   + Other talks of note to Astronomers?
 
 
-### Notes
+## Notes
 
 - Minisymposium: talks where people can talk about how they used julia, sharing their experience, what went well, what didn't go well.
 - https://speakerdeck.com/eford/why-your-next-project-should-use-julia
@@ -591,9 +601,9 @@ Propose your topic:
     - In-situ processing of data from Gemini, JCMT, HST, JWST, etc.
     - Let me know if you'd like to give it a spin
 
-## 2022-05-27 18:00 UTC
+# 2022-05-27 18:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -601,20 +611,20 @@ Add yourself (name, affiliation, any other information you want to share):
 - Mosè Giordano (UCL)
 - Alexander Plavin (Lebedev Physical Institute)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
 - Improving PyCall to efficiently access string arrays.
 
-### Notes
+## Notes
 
 - [Numpy arrays of `str` dtype are not converted to Arrays `PyCall#901`](https://github.com/JuliaPy/PyCall.jl/issues/901)
 - We have a GSoC student working on [Spectral Timing in Julia](https://summerofcode.withgoogle.com/programs/2022/projects/M1uhkggE), porting [stingray](https://github.com/StingraySoftware/stingray) to Julia
 
-## 2022-04-29 18:00 UTC
+# 2022-04-29 18:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -625,13 +635,13 @@ Add yourself (name, affiliation, any other information you want to share):
 - Mosè Giordano (UCL)
 - Denis F. Cioffi (GWU)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
 - Presentation from Kiran on Dedispersion and radio transients
 
-### Notes
+## Notes
 
 - Kiran's talk:
     - [`Dedisp.jl`](https://github.com/kiranshila/Dedisp.jl): "Brute-force dedispersion for radio transient detection"
@@ -648,9 +658,9 @@ Propose your topic:
         - Kiran's efforts in writing a Julia parser in Rust [`julia-syntax`](https://github.com/kiranshila/julia-syntax)
         - Compared to the new Julia implementation by Chris Foster [`JuliaSyntax.jl`](https://github.com/c42f/JuliaSyntax.jl)
 
-## 2022-03-25 18:00 UTC
+# 2022-03-25 18:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -663,7 +673,7 @@ Add yourself (name, affiliation, any other information you want to share):
 - Max Hawkins (U Alabama)
 - Kazu Akiyama (MIT Haystack)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
@@ -672,7 +682,7 @@ Propose your topic:
 - A Letter of Intent has been submitted for a Julia tutorial for the Astronomical Data Analysis Software and Systems (ADASS) meeting in early November.
 - AstroImages update (William)
 
-### Notes
+## Notes
 
 - Dave gave a presentation about he uses Julia in Astronomy
     - High speed data acquisition and signal processing
@@ -696,9 +706,9 @@ Propose your topic:
     - The Pluto team is looking for community notebooks to showcase on their new website that is currently under construction [here](https://plutojl-preview.netlify.app/)
     - More discussion about the site can be found on the [Zulip](https://julialang.zulipchat.com/#narrow/stream/257776-Pluto.2Ejl-development/topic/New.20website)
 
-## 2022-02-25 19:00 UTC
+# 2022-02-25 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -708,14 +718,14 @@ Add yourself (name, affiliation, any other information you want to share):
 - Mosè Giordano (RSE, UCL)
 - Dave MacMahon (UCB)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
 - GSOC status, can anyone give a report?
 - ADASS XXXII Meeting (2022 10/31-11/4, virtual), Presenting a Julia tutorial
 
-### Notes
+## Notes
 
 - Projects ideas for OpenAstronomy: https://openastronomy.org/gsoc/gsoc2022/#/projects.  At the moment only collecting ideas.
 - Paul is considering giving a Julia tutorial at [ADASS XXXII](https://www.adass.org/index.html), comparing with Python.  Show Julia capabilities in general (also composability, units, errors, but also Symbolics.jl, CUDA.jl), but you don't have to leave your old code behind: `ccall`, `PyCall.jl` are good options.
@@ -728,9 +738,9 @@ Propose your topic:
     - could use some help making the FileIO load / save interface work
 - Dave suggested for the future meetings to have individuals presenting a few slides about how they use Julia in their astro work.  Maybe one or two pre-scheduled volunteers per meeting giving a ~10 minute talk.  It doesn't have to be every meeting, but it could be nice way to have a bit of extended introductions as well as learning new Julian ways of doing things.
 
-## 2022-01-28 19:00 UTC
+# 2022-01-28 19:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -744,7 +754,7 @@ Add yourself (name, affiliation, any other information you want to share):
 - Yilun Guan (Postdoc, Dunlap Institute, University of Toronto)
 - Dave MacMahon (UC Berkeley)
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
@@ -764,7 +774,7 @@ Propose your topic:
     - One example I've been thinking of is using IPAC's [TAP service](https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html) to visualize bright stars in the sky that are known exoplanet hosts, possibly with William's new work with AstroImages.jl and WCS support. Does this seem feasible?
     - A quick draft using TAP with HTTP.jl can be found [here](https://icweaver.github.io/WASP-50b/html/09_pop.jl.html)
 
-### Notes of the meeting
+## Notes of the meeting
 
 - https://github.com/JuliaAstro/AstroImages.jl/issues/29 is working for most images
 - we need more integration between FITSIO.jl and WCS.jl
@@ -781,9 +791,9 @@ Propose your topic:
     - Pluto.jl weekly meetings (17:00 UTC every Thursday) channel on [zulip](https://julialang.zulipchat.com/#narrow/stream/257776-Pluto.2Ejl-development/topic/Weekly.20Pluto.20meetups) and [meeting notes](https://juliapluto.github.io/weekly-call-notes/) (still playing with the formatting). All are welcome to join!
 
 
-## 2021-12-09 20:00 UTC
+# 2021-12-09 20:00 UTC
 
-### Participants
+## Participants
 
 Add yourself (name, affiliation, any other information you want to share):
 
@@ -799,7 +809,7 @@ Add yourself (name, affiliation, any other information you want to share):
 - Max Hawkins (U. of Alabama undergrad)
 - ...
 
-### Agenda
+## Agenda
 
 Propose your topic:
 
@@ -809,7 +819,7 @@ Propose your topic:
 - Regular meetings?
 - Composability: images ecosystem
 
-### Notes of the meeting
+## Notes of the meeting
 
 * Kiran is working on [`NOVAS.jl`](https://github.com/kiranshila/NOVAS.jl)
 * units for astronomy ([`UnitfulAngles.jl`](https://github.com/yakir12/UnitfulAngles.jl))
@@ -818,4 +828,4 @@ Propose your topic:
 * advertise Julia packages in https://ascl.net/
 * we usually apply for Google Summer of Code with the [OpenAstronomy](https://openastronomy.org/) organisation, consider the opportunity of being a student or a mentor
 * in January we'll talk about making the even more regular, biweekly or monthly
-* Fons is looking to add sample Pluto notebooks from the community. This might be a good way to advertise our org as well? Zulip thread [here](https://julialang.zulipchat.com/#narrow/stream/257776-Pluto.2Ejl-development/topic/Come.20develop.20for.20Pluto!/near/264501732)### ## # 
+* Fons is looking to add sample Pluto notebooks from the community. This might be a good way to advertise our org as well? Zulip thread [here](https://julialang.zulipchat.com/#narrow/stream/257776-Pluto.2Ejl-development/topic/Come.20develop.20for.20Pluto!/near/264501732)
