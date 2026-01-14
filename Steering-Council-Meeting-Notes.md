@@ -6,7 +6,6 @@
 
 - Received notice today that they are no longer able to review applications due to an internal leadership and strategic planning process transition on their end.
 - They encourage us to re-apply when their application window opens again (estimated window is sometime in Q2 on their website)
-- They encourage us to re-apply when their application window opens again (estimated window is sometime in Q2 on their website)
 
 ## ASDF.jl / ASDF2.jl (Ian, Fergus)
 
