@@ -1,3 +1,45 @@
+## 2026-01-14 18:30 UTC [Steering Council Meeting 2]
+
+**Participants:** Fergus Baker (Newcastle), Ian Weaver (SETI), Paul Barrett (GWU)
+
+### NumFOCUS (Ian, Paul)
+
+- Received notice today that they are no longer able to review applications due to an internal leadership and strategic planning process transition on their end.
+- They encourage us to re-apply when their application window opens again (estimated window is sometime in Q2 on their website)
+- They encourage us to re-apply when their application window opens again (estimated window is sometime in Q2 on their website)
+
+### ASDF.jl / ASDF2.jl (Ian, Fergus)
+
+- Discuss how we can signal [ASDF2.jl](https://github.com/JuliaAstro/ASDF2.jl) as being the main asdf package to use in our ecosystem. [Tracking issue here](https://github.com/JuliaAstro/ASDF2.jl/issues/5).
+- Renaming packages is difficult. Potential alternative: move contents of ASDF2.jl to ASDF.jl, cut a breaking release.
+- Are there other packages we can look to that had similar goals / migration processes?
+- Update: Try asking Erik about swapping the codebases. If not, just make a breaking release in ASDF.jl and copy codebase of ASDF2.jl over.
+- To condider: preserving git history, git blame. A purge commit may the be way forward. Ian will connect Fergus with Erik to discuss next steps.
+
+### SolarPosition.jl (Paul)
+
+- Sees it as a subset of Astrometry.jl, Stefan does not. Perhaps can discuss more over a hackathon
+- Refraction effects issue: innacurate in majority of models that we use, we just don't have the local information necessary
+
+### SpectralFitting.jl (Fergus)
+
+- Working on moving out the OGIP parser
+- Could then use Spectra.jl as base package
+
+### Fireplace (Fergus)
+
+- Planning a hackathon, will put more info on the fireplace
+
+### AAS workshop (Paul)
+
+- Schedule format worked well
+- 1st day is pretty good already, day 2 could use another pass
+- Would be good to codify this in the wiki
+- Drop Dr. Watson usage
+- Fergus shared these fantastic resources from their workshop: <https://cosroe.com/talks.html#2025-04-28---2025-04-30--Julia-Introduction-Lectures--Online-to-Sardinia>
+
+---
+
 ## 2025-12-10 18:30 UTC [Steering Council Meeting 1]
 
 ### Participants
