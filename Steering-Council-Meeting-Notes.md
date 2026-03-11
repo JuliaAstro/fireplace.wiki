@@ -1,3 +1,42 @@
+# 2026-03-11 18:30 UTC [Steering Council Meeting 3]
+
+**Participants**
+Paul Barrett (GWU), Chris Garling (UVA), Ian Weaver (SETI), Fergus Baker (Newcastle)
+
+## Status Update
+
+* Migration of ASDF2.jl to ASDF.jl
+* Need release to ASDF.jl
+* [2.0 release to-dos](https://github.com/JuliaAstro/ASDF.jl/issues/13)
+* Ian making a quickstart example and opening an issue if anything breaks
+
+## FITSFiles.jl (Paul)
+
+* RICE compression working now
+* Ian updating learn.juliaastro section as needed
+
+## SOFA Package (Paul)
+
+* Make SOFA subpackage independent of Astrometry.jl
+* Move to SOFA.jl
+* Aim is for Astrometry.jl to be a simplified version of SOFA
+* Paul reaching out to SOFA maintainers to discuss
+
+## GSoC (Fergus)
+
+[Timeline here](https://summerofcode.withgoogle.com/organizations/openastronomy/programs/2026/timeline) (must be logged in as mentor)
+* March 31, 2026 11:00 AM: Proposal Deadline
+* April 21, 2026 11:00 AM: Proposal Ranking Deadline 
+* Can direct interested people to the [tracking issue here](https://github.com/JuliaAstro/Spectra.jl/issues/47) until applicants are selected
+
+## Package maintenance (Chris)
+
+* General to-do: Start testing out new dependabot workflow, look for rough edges like tests not triggering
+
+## Advisory Council (Paul)
+
+* Get advisor council going. Paul following up.
+
 # 2026-01-14 18:30 UTC [Steering Council Meeting 2]
 
 **Participants:** Fergus Baker (Newcastle), Ian Weaver (SETI), Paul Barrett (GWU)
