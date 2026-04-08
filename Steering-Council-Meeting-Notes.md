@@ -1,3 +1,14 @@
+# 2026-04-08 17:30 UTC [Steering Council Meeting 4]
+
+**Participants**
+Paul Barrett (GWU), Chris Garling (UVA), Ian Weaver (SETI), Fergus Baker (Newcastle)
+
+* GSoC applications are in. Reviews due by 17 Apr. (Fergus)
+* FITSFiles.jl v0.4 release in the works (Paul)
+* ASDF.jl almost ready to tag for v2. Remaining to-dos [here](https://github.com/JuliaAstro/ASDF.jl/issues/13). (Ian)
+* Astroalign.jl: RANSAC implemented (Chris)
+* [New dust map](https://github.com/JuliaAstro/DustExtinction.jl/pull/92) for DustExtinction.jl (Chris)
+
 # 2026-03-11 18:30 UTC [Steering Council Meeting 3]
 
 **Participants**
