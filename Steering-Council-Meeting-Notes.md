@@ -1,3 +1,30 @@
+# 2026-05-13 16:00 UTC
+
+**Participants**
+Paul, Chris, Fergus, Ian
+
+## ASDF.jl (Ian)
+
+- Ready for review, Brett taking a look later this month.
+
+## SOFA.jl (Ian, Paul)
+
+- jll registered
+- Paul getting in touch about migrating sub-package from Astrometry.jl
+
+## ConsensusFitting.jl (Chris)
+
+- Moving to JuliaImages
+
+## GSOC
+
+- Next meeting Friday, May 22nd
+
+## NumFOCUS
+
+- Expecting announcement end of next month about status of accepting applications again
+- Original [application here](https://hackmd.io/@icweaver/JuliaAstro-NumFOCUS)
+
 # 2026-04-08 17:30 UTC [Steering Council Meeting 4]
 
 **Participants**
