@@ -1,3 +1,12 @@
+# 2026-07-08 17:30 UTC
+
+**Participants**
+Paul, Chris, Ian
+
+- [FITSWCS.jl](https://github.com/JuliaAstro/FITSWCS.jl) (Chris)
+  - Pure Julia implementation of WCS standard
+  - Paul's WIP WorldCoords.jl package would do something similar, be integrated inside of [FITSFiles.jl](https://github.com/JuliaAstro/FITSFiles.jl)
+
 # 2026-05-13 16:00 UTC
 
 **Participants**
