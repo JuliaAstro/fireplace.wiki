@@ -1,3 +1,24 @@
+# 2026-09-16 17:30 UTC
+
+**Participants**
+Paul, Chris, Ian
+
+## GWCS, Roman
+- Chris working on initial implementation and feature list, will share with JuliaAstro when design starts to settle
+- WorldCoords.jl - Paul working on a different design too
+- Prior art in astropy's design. Essentially a container of astropy units.
+
+## Radio
+
+- [AURIS.jl](https://github.com/JuliaAstro/AURIS.jl) - Has been Paul B. and Paul T.'s primary focus these past few months with the RAG (Radio Astronomy Group). Focus on performance compared to Python implementations of common radio astro utilitly packages.
+    - Uses [MeasurementSets.jl](https://github.com/JuliaAstro/MeasurementSets.jl) for data I/O
+    - Uses [ScienceDataModel.jl](https://github.com/JuliaAstro/ScienceDataModel.jl) for archiving
+
+## SOFA.jl
+
+- v1 released, almost ready to announce
+- may try to address remaining two issues  first (#46, #51) if feasible -Ian 
+
 # 2026-07-08 17:30 UTC
 
 **Participants**
