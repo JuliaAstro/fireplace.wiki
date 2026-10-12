@@ -1,3 +1,52 @@
+# 2026-10-12 17:30 UTC
+
+Participants: Fergus, Ian, Paul
+
+## Pulsars / FRBs (Ian)
+
+- <https://github.com/JuliaAstro/fireplace/issues/7>
+- Scott Ransom now in the loop: <https://github.com/JuliaAstro/JuliaAstro.github.io/pull/224>
+
+## WorldCoordinates.jl (Paul)
+
+- Now implemented
+- Superset of WCSLib (implements spline interp)
+- Next steps:
+    1. integrate into FITSFiles.jl
+    1. make public
+    1. check in with Chris about comparison to FITSWCS.jl
+
+## FITSFiles.jl (Paul, Fergus)
+
+- <https://github.com/JuliaAstro/FITSFiles.jl/pull/46>: Paul will follow up after WorldCoordinates.jl/FITSFiles.jl integration work
+
+## SOFA.jl (Ian, Paul)
+
+- <https://github.com/JuliaAstro/SOFA.jl/pull/47>: Ian following up
+- [MeasurementSets.jl](https://github.com/JuliaAstro/MeasurementSets.jl) has a SOFA extension now
+
+## AURIS.jl (Paul)
+
+- MeasurementSets.jl getting close to a release
+- XRadio.jl dev underway
+- ScienceDataModel.jl dev underway
+- Holding bi-weekly RAG meetings
+
+## ASDF.jl (Ian)
+
+- <https://github.com/JuliaAstro/ASDF.jl/pulls>
+
+## SkyCoords.jl (Ian)
+
+- <https://github.com/JuliaAstro/SkyCoords.jl/pull/101>: More coordinate types coming down the pipeline
+- To consider: unifying space and time coords, see Jacob's recent Dates.jl comms
+
+## Website (Ian)
+
+To-do:
+- [ ] Add <https://github.com/astrozot/VirtualObservatorySAMP.jl>. Context: <https://github.com/JuliaAstro/SAOImageDS9.jl/issues/13#issuecomment-3217432269>
+- [ ] Add astroquery to roadmap
+
 # 2026-09-16 17:30 UTC
 
 **Participants**
