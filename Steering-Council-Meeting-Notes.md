@@ -44,8 +44,8 @@ Participants: Fergus, Ian, Paul
 ## Website (Ian)
 
 To-do:
-- [ ] Add <https://github.com/astrozot/VirtualObservatorySAMP.jl>. Context: <https://github.com/JuliaAstro/SAOImageDS9.jl/issues/13#issuecomment-3217432269>
-- [ ] Add astroquery to roadmap
+- [x] Add <https://github.com/astrozot/VirtualObservatorySAMP.jl>. Context: <https://github.com/JuliaAstro/SAOImageDS9.jl/issues/13#issuecomment-3217432269> (<https://github.com/JuliaAstro/JuliaAstro.github.io/pull/228>)
+- [x] Add astroquery to roadmap (<https://github.com/JuliaAstro/JuliaAstro.github.io/pull/226>)
 
 # 2026-09-16 17:30 UTC
 
